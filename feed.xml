@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Quiet Signal</title>
+    <link>https://gonzo-code.github.io/tw-feed/</link>
+    <language>en-us</language>
+    <description>Short notes on signal, static, and the quiet spaces in between. A low-key independent audio notebook.</description>
+    <itunes:author>Quiet Signal</itunes:author>
+    <itunes:summary>Short notes on signal, static, and the quiet spaces in between. A low-key independent audio notebook.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <itunes:owner>
+      <itunes:name>Quiet Signal</itunes:name>
+      <itunes:email>toormund@wearehackerone.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://gonzo-code.github.io/tw-feed/cover.jpg"/>
+    <image>
+      <url>https://gonzo-code.github.io/tw-feed/cover.jpg</url>
+      <title>Quiet Signal</title>
+      <link>https://gonzo-code.github.io/tw-feed/</link>
+    </image>
+    <lastBuildDate>Fri, 27 Nov 2026 19:14:05 GMT</lastBuildDate>
+    <item>
+      <title>Episode 1 - Placeholder</title>
+      <guid isPermaLink="false">quiet-signal-ep-0001</guid>
+      <pubDate>Fri, 27 Nov 2026 19:14:05 GMT</pubDate>
+      <description>Welcome to Quiet Signal. This is a short placeholder episode while the feed is being set up. Thanks for listening.</description>
+      <itunes:summary>Welcome to Quiet Signal. This is a short placeholder episode while the feed is being set up. Thanks for listening.</itunes:summary>
+      <itunes:author>Quiet Signal</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <enclosure url="https://gonzo-code.github.io/tw-feed/ep1.m4a" type="audio/x-m4a" length="29179"/>
+    </item>
+  </channel>
+</rss>
