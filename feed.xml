@@ -22,17 +22,18 @@
       <title>Quiet Signal</title>
       <link>https://gonzo-code.github.io/tw-feed/</link>
     </image>
-    <lastBuildDate>Fri, 27 Nov 2026 19:14:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 19:29:50 GMT</lastBuildDate>
     <item>
       <title>Episode 1 - Placeholder</title>
       <guid isPermaLink="false">quiet-signal-ep-0001</guid>
-      <pubDate>Fri, 27 Nov 2026 19:14:05 GMT</pubDate>
+      <pubDate>Fri, 27 Nov 2026 19:29:50 GMT</pubDate>
       <description>Welcome to Quiet Signal. This is a short placeholder episode while the feed is being set up. Thanks for listening.</description>
       <itunes:summary>Welcome to Quiet Signal. This is a short placeholder episode while the feed is being set up. Thanks for listening.</itunes:summary>
       <itunes:author>Quiet Signal</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>1</itunes:episode>
-      <enclosure url="https://gonzo-code.github.io/tw-feed/ep1.m4a" type="audio/x-m4a" length="29179"/>
+      <itunes:duration>8</itunes:duration>
+      <enclosure url="https://gonzo-code.github.io/tw-feed/ep1.mp3" type="audio/mpeg" length="50855"/>
     </item>
   </channel>
 </rss>
